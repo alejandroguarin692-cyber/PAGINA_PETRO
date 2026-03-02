@@ -7,13 +7,15 @@
 
 /* Body y fondo */
 body {
+
+
   margin: 0;
   min-height: 150vh; /* hace la página más larga */
   display: flex;
   flex-direction: column;
   font-family: Arial, sans-serif;
-  background-image: url("../img/PETROpe.png");
-  background-size: 40%;
+  background-image: url("../img/Presidente_Gustavo_Petro_Urrego.jpg");
+  background-size: 100%;
   background-position: center;
   background-repeat: no-repeat;
 }
@@ -57,17 +59,19 @@ p {
   padding: 50px;
   margin: 50px auto;
   border-radius: 18px;
-  box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+  box-shadow: 0 15px 40px rgba(100, 100, 100, 0.4);
   transition: 0.3s ease;
 
 }
-.biografia h2{
-  color: rgb(16, 190, 0);
+.biografia {
+  color: rgb(109, 109, 109);
 }
 
 .biografia:hover {
   transform: translateY(-8px);
 }
+
+
 
 /* ===== GIF ===== */
 .petro-gif {
@@ -86,7 +90,7 @@ p {
 /*  FOOTER  */
 .footer {
   margin-top: auto;
-  background: rgba(0,0,0,0.7);
+  background: rgba(49, 49, 49, 0.7);
   text-align: center;
   padding: 25px;
   font-size: 14px;
@@ -110,13 +114,15 @@ p {
 .header h1 {
   font-size: 40px; /* LE DQAMOS TAMAÑO AL TITULO*/
   letter-spacing: 2px;
-  color: rgb(16, 190, 0);
+  color: rgb(161, 161, 161);
+  
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* LE DAMOS UN ESTILO DE FUENTE DIFERENTE AL TITULO*/
 }
 
 .header h4 {
   margin-top: 10px; /* LE DAMOS UN ESPACIO*/
   font-weight: 300; /* LE DAMOS UN PESO MAS LIGERO AL TEXTO*/
-  color: rgb(16, 190, 0);
+  color: rgb(161, 161, 161);
 }
 
 
@@ -127,7 +133,7 @@ p {
 
 
   /* Fondo degradado diagonal (oscuro moderno) */
-  background: linear-gradient(135deg, #1f1f1f, #2c2c2c);
+  background: linear-gradient(135deg, #6b6b6b, #2c2c2c);
 
   /* Color del texto (rojo fuerte) */
   color: rgb(230, 230, 230);
