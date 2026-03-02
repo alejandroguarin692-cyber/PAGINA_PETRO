@@ -1,0 +1,197 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body y fondo */
+body {
+  margin: 0;
+  min-height: 150vh; /* hace la página más larga */
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  background-image: url("../img/PETROpe.png");
+  background-size: 40%;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/*  CONTENEDOR  */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/*  TITULOS  */
+h1 {
+  margin-top: 80px;
+  text-align: center;
+  font-size: 42px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+h4 {
+  text-align: center;
+  margin-top: 10px;
+  font-weight: 300;
+  opacity: 0.8;
+}
+
+/* ===== PARRAFOS ===== */
+p {
+  margin: 30px auto;
+  max-width: 850px;
+  line-height: 1.8;
+  font-size: 18px;
+  text-align: justify;
+}
+
+/* ===== TARJETA BIOGRAFIA ===== */
+.biografia {
+  background: rgba(0, 0, 0, 0.08);
+  backdrop-filter: blur(12px);
+  padding: 50px;
+  margin: 50px auto;
+  border-radius: 18px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+  transition: 0.3s ease;
+
+}
+.biografia h2{
+  color: rgb(16, 190, 0);
+}
+
+.biografia:hover {
+  transform: translateY(-8px);
+}
+
+/* ===== GIF ===== */
+.petro-gif {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 400px;
+  border-radius: 12px;
+  transition: 0.3s ease;
+}
+
+.petro-gif:hover {
+  transform: scale(1.1);
+}
+
+/*  FOOTER  */
+.footer {
+  margin-top: auto;
+  background: rgba(0,0,0,0.7);
+  text-align: center;
+  padding: 25px;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+/*  RESPONSIVE  */
+@media (max-width: 768px) {
+  h1 { font-size: 28px; }
+  p { font-size: 16px; padding: 0 15px; }
+  .biografia { padding: 30px; }
+  .petro-gif { width: 100px; }
+}
+
+.header {
+  background: rgba(0, 0, 0, 0.6); /* AQUI LE  DAMOS UN FONDO AL EMCABEZADO*/
+  padding: 40px 20px;
+  text-align: center; /* CENTRA EN TEXTO EN EN HEADER*/
+}
+
+.header h1 {
+  font-size: 40px; /* LE DQAMOS TAMAÑO AL TITULO*/
+  letter-spacing: 2px;
+  color: rgb(16, 190, 0);
+}
+
+.header h4 {
+  margin-top: 10px; /* LE DAMOS UN ESPACIO*/
+  font-weight: 300; /* LE DAMOS UN PESO MAS LIGERO AL TEXTO*/
+  color: rgb(16, 190, 0);
+}
+
+
+/*  ASIDE PRINCIPAL  */
+.info-extra {
+
+   width: 420px;   /* Cambia este número para hacerlo más pequeño o más grande */
+
+
+  /* Fondo degradado diagonal (oscuro moderno) */
+  background: linear-gradient(135deg, #1f1f1f, #2c2c2c);
+
+  /* Color del texto (rojo fuerte) */
+  color: rgb(230, 230, 230);
+
+  /* Espacio interno para que el texto no quede pegado */
+  padding: 30px;
+
+  /* Esquinas redondeadas */
+  border-radius: 40px;
+
+  /* Sombra verde que da efecto flotante */
+  /* 0 = no se mueve horizontal */
+  /* 20px = baja la sombra */
+  /* 40px = difuminado */
+  /* rgba = color verde con transparencia */
+  box-shadow: 0 20px 40px rgba(53, 235, 8, 0.4);
+
+  /* Altura automática según el contenido */
+  height: fit-content;
+}
+
+
+/* ===== TÍTULO DEL ASIDE ===== */
+.info-extra h3 {
+
+  /* Espacio debajo del título */
+  margin-bottom: 20px;
+
+  /* Tamaño del texto */
+  font-size: 20px;
+
+  /* Separación entre letras */
+  letter-spacing: 1px;
+
+  /* Línea decorativa debajo del título */
+  border-bottom: 2px solid rgba(255,255,255,0.3);
+
+  /* Espacio entre el texto y la línea */
+  padding-bottom: 10px;
+}
+
+
+/* ===== LISTA ===== */
+.info-extra ul {
+
+  /* Quita los puntos de la lista */
+  list-style: none;
+
+  /* Quita el espacio interno que trae por defecto */
+  padding: 0;
+}
+
+
+/* ===== ELEMENTOS DE LA LISTA ===== */
+.info-extra li {
+
+  /* Espacio entre cada línea */
+  margin-bottom: 15px;
+
+  /* Tamaño del texto */
+  font-size: 15px;
+}
+
+.info-extra h3{
+  color: rgb(16, 190, 0);
+
+}
